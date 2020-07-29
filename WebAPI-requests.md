@@ -6,7 +6,7 @@ Method GET:
 
 Return a maximum of 10 movies that where launched in the _year starting at _offset.
 
-Example:
+### Example:
 
 Params:
 ```
@@ -95,7 +95,7 @@ Method GET:
 
 Return a maximum of 10 movies that where launched in the _year and of that _genre starting at _offset.
 
-Example:
+### Example:
 
 Params:
 ```
@@ -183,7 +183,7 @@ Method GET:
 
 Return a maximum of 10 movies which are the _offset-th to (_offset + 10)-th movies ordered by the rating, the value K is passed to limit the total number of movies.
 
-Example:
+### Example:
 
 Params:
 ```
