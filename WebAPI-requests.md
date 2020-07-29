@@ -6,69 +6,74 @@ Method GET:
 
 Return a maximum of 10 movies that where launched in the _year starting at _offset.
 
+Example:
+
+Params:
+year=1979&offset=30
+
 Response:
 ```javascript
-[{
-	"Name": "#SCREAMERS ",
-	"Genres": "Horror",
-	"Votes": 3,
-	"Rating": 2.33333333,
-	"Year": 2016
-}, {
-	"Name": "'63 Boycott ",
-	"Genres": "Documentary",
-	"Votes": 1,
-	"Rating": 4.5,
-	"Year": 2016
-}, {
-	"Name": "10 Cloverfield Lane ",
-	"Genres": "Thriller",
-	"Votes": 3660,
-	"Rating": 3.71461749,
-	"Year": 2016
-}, {
-	"Name": "100 Streets ",
-	"Genres": "Drama",
-	"Votes": 10,
-	"Rating": 2.95,
-	"Year": 2016
-}, {
-	"Name": "100 metros ",
-	"Genres": "Drama",
-	"Votes": 11,
-	"Rating": 3.40909091,
-	"Year": 2016
-}, {
-	"Name": "1000 Rupee Note ",
-	"Genres": "Drama",
-	"Votes": 2,
-	"Rating": 3.5,
-	"Year": 2016
-}, {
-	"Name": "11 September Vragen ",
-	"Genres": "Documentary",
-	"Votes": 0,
-	"Rating": 0.0,
-	"Year": 2016
-}, {
-	"Name": "11.22.63 ",
-	"Genres": "Drama, Thriller",
-	"Votes": 215,
-	"Rating": 3.65581395,
-	"Year": 2016
-}, {
-	"Name": "11:55 ",
-	"Genres": "Crime, Drama",
-	"Votes": 5,
-	"Rating": 3.2,
-	"Year": 2016
-}, {
-	"Name": "12 Feet Deep ",
-	"Genres": "Thriller",
-	"Votes": 10,
-	"Rating": 2.8,
-	"Year": 2016
-}]
+ [{
+ 	"Name": "Associate, The (Associé, L') ",
+ 	"Genres": "Comedy",
+ 	"Votes": 33,
+ 	"Rating": 2.8030303,
+ 	"Year": 1979
+ }, {
+ 	"Name": "Autumn Marathon ",
+ 	"Genres": "Comedy, Drama",
+ 	"Votes": 61,
+ 	"Rating": 3.80327869,
+ 	"Year": 1979
+ }, {
+ 	"Name": "Baby Love ",
+ 	"Genres": "(no genres listed)",
+ 	"Votes": 0,
+ 	"Rating": 0.0,
+ 	"Year": 1979
+ }, {
+ 	"Name": "Baby Snakes ",
+ 	"Genres": "(no genres listed)",
+ 	"Votes": 9,
+ 	"Rating": 3.33333333,
+ 	"Year": 1979
+ }, {
+ 	"Name": "Babylon XX ",
+ 	"Genres": "Drama",
+ 	"Votes": 2,
+ 	"Rating": 2.75,
+ 	"Year": 1979
+ }, {
+ 	"Name": "Ball Lightning ",
+ 	"Genres": "Comedy",
+ 	"Votes": 2,
+ 	"Rating": 3.0,
+ 	"Year": 1979
+ }, {
+ 	"Name": "Baton Baton Mein ",
+ 	"Genres": "Comedy, Drama, Romance",
+ 	"Votes": 1,
+ 	"Rating": 3.0,
+ 	"Year": 1979
+ }, {
+ 	"Name": "Bear Island ",
+ 	"Genres": "Action, Adventure, Mystery, Thriller",
+ 	"Votes": 6,
+ 	"Rating": 3.58333333,
+ 	"Year": 1979
+ }, {
+ 	"Name": "Beauty and the Beast ",
+ 	"Genres": "Drama, Fantasy, Horror, Romance",
+ 	"Votes": 14,
+ 	"Rating": 3.57142857,
+ 	"Year": 1979
+ }, {
+ 	"Name": "Being There ",
+ 	"Genres": "Comedy, Drama",
+ 	"Votes": 6281,
+ 	"Rating": 3.9737303,
+ 	"Year": 1979
+ }]
 ```
 
 ## Year Count ##
@@ -77,18 +82,22 @@ Response:
 
 Method GET:
 
-Return an integer value that is the number of movies that were launched on that year.
+Return an integer value that is the number of movies that were launched on that _year.
 
 
 
 ## Genre and Year Query ##
 
-/moviesapi/v1/genreyearquery?year=_year&query=_query
+/moviesapi/v1/genreyearquery?year=_year&genre=_genre&offset=0
 
 Method GET:
 
 Return a maximum of 10 movies that where launched in the _year and of that _genre starting at _offset.
 
+Example:
+
+Params:
+_year=2015&genre=Crime&offset=0
 
 Response:
 ```javascript
@@ -152,5 +161,92 @@ Response:
 	"Votes": 2,
 	"Rating": 3.5,
 	"Year": 2015
+}]
+```
+
+## Genre and Year Count ##
+
+/moviesapi/v1/genrecount?year=_year&genre=_genre
+
+Method GET:
+
+Return an integer value that is the number of movies that were launched on that _year and of the given _genre.
+
+
+## Top K Query ##
+
+/moviesapi/v1/topkrating?K=_K&offtset=_offset
+
+Method GET:
+
+Return a maximum of 10 movies which are the _offset-th to (_offset + 10)-th movies ordered by the rating, the value K is passed to limit the total number of movies.
+
+Example:
+
+Params:
+K=45&_offset=10
+
+Response:
+```javascript
+[{
+	"Name": "Christmas Angel ",
+	"Genres": "Comedy, Drama, Romance",
+	"Votes": 2,
+	"Rating": 5.0,
+	"Year": 2009
+}, {
+	"Name": "Christmas on Salvation Street ",
+	"Genres": "(no genres listed)",
+	"Votes": 2,
+	"Rating": 5.0,
+	"Year": 2014
+}, {
+	"Name": "Civilisation ",
+	"Genres": "(no genres listed)",
+	"Votes": 2,
+	"Rating": 5.0,
+	"Year": 1969
+}, {
+	"Name": "El camino ",
+	"Genres": "Drama",
+	"Votes": 2,
+	"Rating": 5.0,
+	"Year": 2008
+}, {
+	"Name": "FB: Fighting Beat ",
+	"Genres": "Action",
+	"Votes": 2,
+	"Rating": 5.0,
+	"Year": 2007
+}, {
+	"Name": "Final Recourse ",
+	"Genres": "Drama, Thriller",
+	"Votes": 2,
+	"Rating": 5.0,
+	"Year": 2013
+}, {
+	"Name": "Foster ",
+	"Genres": "Documentary",
+	"Votes": 2,
+	"Rating": 5.0,
+	"Year": 2018
+}, {
+	"Name": "Genius on Hold ",
+	"Genres": "(no genres listed)",
+	"Votes": 2,
+	"Rating": 5.0,
+	"Year": 2013
+}, {
+	"Name": "Going Attractions: The Definitive Story of the American Drive-in Movie ",
+	"Genres": "Children, Documentary",
+	"Votes": 2,
+	"Rating": 5.0,
+	"Year": 2013
+}, {
+	"Name": "It Ain't Hay ",
+	"Genres": "Comedy",
+	"Votes": 2,
+	"Rating": 5.0,
+	"Year": 1943
 }]
 ```
