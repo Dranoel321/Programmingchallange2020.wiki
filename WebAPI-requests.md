@@ -1,4 +1,6 @@
-Year Query(/moviesapi/yearquery?year=_year&offset=_offset)
+## Year Query ##
+
+(/moviesapi/yearquery?year=_year&offset=_offset)
 
 Method GET:
 
