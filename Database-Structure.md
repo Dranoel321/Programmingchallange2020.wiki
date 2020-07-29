@@ -1,5 +1,5 @@
 ## Table movies ##
-```
+```javascript
 TABLE "movies" (
 	"movieId"	INTEGER,
 	"name"	TEXT,
@@ -12,7 +12,7 @@ TABLE "movies" (
 ```
 
 ## Table genres ##
-```
+``` javascript
 TABLE "genres" (
 	"genreId"	INTEGER,
 	"movieId"	INTEGER,
