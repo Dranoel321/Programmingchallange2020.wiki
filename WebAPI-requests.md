@@ -9,8 +9,9 @@ Return a maximum of 10 movies that where launched in the _year starting at _offs
 Example:
 
 Params:
+```
 year=1979&offset=30
-
+```
 Response:
 ```javascript
  [{
