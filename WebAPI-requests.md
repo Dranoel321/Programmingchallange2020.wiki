@@ -98,8 +98,8 @@ Return a maximum of 10 movies that where launched in the _year and of that _genr
 Example:
 
 Params:
-_year=2015&genre=Crime&offset=0
-
+```_year=2015&genre=Crime&offset=0
+```
 Response:
 ```javascript
 [{
@@ -185,8 +185,8 @@ Return a maximum of 10 movies which are the _offset-th to (_offset + 10)-th movi
 Example:
 
 Params:
-K=45&_offset=10
-
+```K=45&_offset=10
+```
 Response:
 ```javascript
 [{
